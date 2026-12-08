@@ -865,6 +865,20 @@
   },
   "standings": [
     {
+      "code": "KIL",
+      "draws": 2,
+      "forfeits": 0,
+      "goal_diff": 16,
+      "goals_against": 16,
+      "goals_for": 36,
+      "losses": 2,
+      "name": "Killer Tomatoes",
+      "played": 10,
+      "points": 20,
+      "rank": 1,
+      "wins": 6
+    },
+    {
       "code": "VVI",
       "draws": 1,
       "forfeits": 0,
@@ -875,22 +889,8 @@
       "name": "Elliott's Vintage Vikings",
       "played": 10,
       "points": 19,
-      "rank": 1,
-      "wins": 6
-    },
-    {
-      "code": "KIL",
-      "draws": 2,
-      "forfeits": 0,
-      "goal_diff": 11,
-      "goals_against": 16,
-      "goals_for": 31,
-      "losses": 2,
-      "name": "Killer Tomatoes",
-      "played": 9,
-      "points": 17,
       "rank": 2,
-      "wins": 5
+      "wins": 6
     },
     {
       "code": "FRU",
@@ -938,12 +938,12 @@
       "code": "OFL",
       "draws": 1,
       "forfeits": 1,
-      "goal_diff": -28,
-      "goals_against": 43,
+      "goal_diff": -33,
+      "goals_against": 48,
       "goals_for": 11,
-      "losses": 7,
+      "losses": 8,
       "name": "Old Flames",
-      "played": 9,
+      "played": 10,
       "points": 0,
       "rank": 6,
       "wins": 0
