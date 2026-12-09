@@ -625,18 +625,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ggwsl-2026f-G1_VVI_SPI@vikings-calendar
-DTSTAMP:20261208T064739Z
-LAST-MODIFIED:20261208T064739Z
-SEQUENCE:7
+DTSTAMP:20261209T190950Z
+LAST-MODIFIED:20261209T190950Z
+SEQUENCE:8
 DTSTART:20261122T230000Z
 DTEND:20261123T003000Z
 SUMMARY:Vintage Vikings 2 - 3 Spitfires (L)
 DESCRIPTION:Final: Vintage Vikings 2 - 3 Spitfires (L)\nBeach #4 (Turf)\n\n
  Standings after this game:\n1. Killer Tomatoes 6-2-2\, 20 pts\, GD +16\n2.
-  Vintage Vikings 6-3-1\, 19 pts\, GD +18\n3. Friends United 5-2-2\, 17 pts
- \, GD +5\n4. Wasabi 5-4-1\, 16 pts\, GD +3\n5. Spitfires 4-4-1\, 13 pts\, 
- GD +1\n6. Old Flames 0-8-1\, 0 pts\, GD -33\n\nUpdated Dec 7\, 2026 10:47 
- PM PST
+  Vintage Vikings 6-3-1\, 19 pts\, GD +18\n3. Friends United 5-2-3\, 18 pts
+ \, GD +5\n4. Wasabi 5-4-1\, 16 pts\, GD +3\n5. Spitfires 4-4-2\, 14 pts\, 
+ GD +1\n6. Old Flames 0-8-1\, 0 pts\, GD -33\n\nUpdated Dec 9\, 2026 11:09 
+ AM PST
 LOCATION:Beach Chalet\, 1500 John F Kennedy\, Golden Gate Park\, San Franci
  sco\, CA
 STATUS:CONFIRMED
